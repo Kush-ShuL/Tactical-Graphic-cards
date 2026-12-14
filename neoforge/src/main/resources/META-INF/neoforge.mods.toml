@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "GPL v3"
+issueTrackerURL = "https://github.com/DoveCotMC/Tactical-Graphic-cards/issues"
+
+[[mods]]
+modId = "tactical_cards"
+version = "${version}"
+displayName = "Tactical Graphic Cards"
+logoFile = "icon.png"
+authors = "Arrokoth, Radekemia"
+description = '''
+Adds explosive graphic cards.
+'''
+
+[[dependencies.tactical_cards]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tactical_cards]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tactical_cards]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

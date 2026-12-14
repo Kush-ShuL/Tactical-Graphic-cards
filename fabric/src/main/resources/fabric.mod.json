@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tactical_cards",
+  "version": "${version}",
+  "name": "Tactical Graphic Cards",
+  "description": "Adds explosive graphic cards.",
+  "authors": ["Arrokoth", "Radekemia"],
+  "contact": {
+    "issues": "https://github.com/DoveCotMC/Tactical-Graphic-cards/issues"
+  },
+  "license": "GPL-3.0",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["mod.arrokoth.tacticalcards.fabric.TacticalCardsFabric"],
+    "client": ["mod.arrokoth.tacticalcards.fabric.TacticalCardsFabricClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "architectury": ">=13.0.0"
+  }
+}

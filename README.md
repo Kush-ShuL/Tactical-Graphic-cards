@@ -1,5 +1,15 @@
 # Tactical Graphic Card
-Tactical Graphic Card is a Mod for Minecraft (Forge) 1.18.2, which added explosive Graphic cards.
+Tactical Graphic Card is a Minecraft 1.21.1 mod for NeoForge and Fabric that adds explosive graphic cards.
+
+## Requirements
+* Minecraft 1.21.1
+* NeoForge 21.1+, or Fabric Loader with Fabric API
+* Architectury API 13+
+
+## Settings
+The file `config/tactical_cards.json` is created on first launch:
+* `destroysTerrain`: whether exploding cards break blocks (default `false`)
+* `causesFire`: whether exploding cards set things on fire (default `true`)
 
 ## Features
 There are currently 8 Graphic cards included in this Mod. Each graphic card also has a Box and a hidden decoration Block (Graphic card id + "_deco")
@@ -19,7 +29,7 @@ There are currently 8 Graphic cards included in this Mod. Each graphic card also
 ### Other Features:
 * Villager Profession: Card seller, which allows players buy Graphic cards.
 * Trading table: Working Block for Card seller.
-* 4 Paintings/Posters (Written in Chinese)
+* 5 Paintings/Posters (Written in Chinese)
 
 ## Credits
 
